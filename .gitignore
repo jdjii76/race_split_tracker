@@ -218,6 +218,13 @@ __marimo__/
 
 # Streamlit local secrets
 .streamlit/secrets.toml
+
+# Xcode user-specific and generated files
+.DS_Store
+xcuserdata/
+*.xcuserstate
+DerivedData/
+
 # Local Supabase credential files (service-role credentials must never be tracked)
 *service-role*
 *service_role*
